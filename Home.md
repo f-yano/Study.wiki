@@ -7,6 +7,7 @@
 * [5月31日(ログ、テストに関して)](https://github.com/f-yano/Study/wiki/5月31日(テストとログの書き方に関して))
 * [6月3日(設計、詳細設計)](https://github.com/f-yano/Study/wiki/6月3日(設計、詳細設計))
 * [6月7日(CRT研修を通して)](https://github.com/f-yano/Study/wiki/6月7日(CRT研修を通して))
+* [6月14日(バッチ作成)](https://github.com/f-yano/Study/wiki/6月14日(バッチ作成))
 
 ## 分からなかった言葉
 * [分からなかった言葉](https://github.com/f-yano/Study/wiki/分からなかった言葉)
