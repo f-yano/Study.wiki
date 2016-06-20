@@ -13,3 +13,4 @@
 * [冗長化について](https://github.com/f-yano/Study/wiki/冗長化について)
 
 ## SQLに関して
+* [シェルスクリプトでMysqlを実行させてたい時](https://github.com/f-yano/Study/wiki/シェルスクリプトでMysqlを実行させてたい時)
