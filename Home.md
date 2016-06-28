@@ -20,4 +20,4 @@
 * [row_array()に関して](https://github.com/f-yano/Study/wiki/row_array()に関して)
 
 ## PHPUnitTest関連
-* [assertTrue/assertFalse]()
+* [assertTrue/assertFalse](https://github.com/f-yano/Study/wiki/assertTrue-assertFalse)
